@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>teste.TauriPlugIn</AssemblyName>
+  </PropertyGroup>
+
+  <PropertyGroup>
+  <OutputPath>..\..\src-tauri\target\$(Configuration)\dotnet</OutputPath>
+  <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+</PropertyGroup>
+
+<ItemGroup>
+  <PackageReference Include="TauriDotNetBridge" Version="2.0.0" />
+  <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.1" />
+</ItemGroup>
+
+<ItemGroup>
+  <None Include="TauriDotNetBridge.runtimeconfig.json" CopyToOutputDirectory="PreserveNewest" />
+</ItemGroup>
+
+</Project>

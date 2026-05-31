@@ -1,0 +1,28 @@
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-dotnet\teste\obj\Debug\teste.csproj.AssemblyReference.cache
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-dotnet\teste\obj\Debug\teste.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-dotnet\teste\obj\Debug\teste.AssemblyInfoInputs.cache
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-dotnet\teste\obj\Debug\teste.AssemblyInfo.cs
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-dotnet\teste\obj\Debug\teste.csproj.CoreCompileInputs.cache
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-dotnet\teste\obj\Debug\teste.csproj.Up2Date
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-tauri\target\Debug\dotnet\teste.TauriPlugIn.deps.json
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-tauri\target\Debug\dotnet\teste.TauriPlugIn.dll
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-tauri\target\Debug\dotnet\teste.TauriPlugIn.pdb
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-dotnet\teste\obj\Debug\teste.TauriPlugIn.dll
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-dotnet\teste\obj\Debug\refint\teste.TauriPlugIn.dll
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-dotnet\teste\obj\Debug\teste.TauriPlugIn.pdb
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-dotnet\teste\obj\Debug\ref\teste.TauriPlugIn.dll
+C:\Users\Elinaldo\Documents\Projetos\testeCSHARP\src-tauri\target\Debug\dotnet\TauriDotNetBridge.runtimeconfig.json
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-tauri\target\Debug\dotnet\TauriDotNetBridge.runtimeconfig.json
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-tauri\target\Debug\dotnet\teste.TauriPlugIn.deps.json
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-tauri\target\Debug\dotnet\teste.TauriPlugIn.dll
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-tauri\target\Debug\dotnet\teste.TauriPlugIn.pdb
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-dotnet\teste\obj\Debug\teste.csproj.AssemblyReference.cache
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-dotnet\teste\obj\Debug\teste.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-dotnet\teste\obj\Debug\teste.AssemblyInfoInputs.cache
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-dotnet\teste\obj\Debug\teste.AssemblyInfo.cs
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-dotnet\teste\obj\Debug\teste.csproj.CoreCompileInputs.cache
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-dotnet\teste\obj\Debug\teste.csproj.Up2Date
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-dotnet\teste\obj\Debug\teste.TauriPlugIn.dll
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-dotnet\teste\obj\Debug\refint\teste.TauriPlugIn.dll
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-dotnet\teste\obj\Debug\teste.TauriPlugIn.pdb
+C:\Users\Elinaldo\Documents\Projetos\Tauri com C#\src-dotnet\teste\obj\Debug\ref\teste.TauriPlugIn.dll
